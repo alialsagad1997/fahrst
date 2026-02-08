@@ -1,0 +1,7 @@
+{
+  "name": "فهرس القيود",
+  "description": "تطبيق لإدارة سجلات القيود بتصميم عصري وأنيق مطابق للتصميم الأصلي",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
